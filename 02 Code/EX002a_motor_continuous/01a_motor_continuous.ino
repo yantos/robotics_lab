@@ -13,23 +13,8 @@ void setup() {
 }
 
 void loop() {
-  // Forward
-  digitalWrite(IN1, HIGH);
-  digitalWrite(IN2, LOW);
-  digitalWrite(ENA, HIGH);
-  delay(3000);
-
-  // Stop and coast
-  digitalWrite(ENA, LOW);
-  delay(2000);
-
-  // Reverse
+  // Run continuously in the negative direction.
   digitalWrite(IN1, LOW);
   digitalWrite(IN2, HIGH);
   digitalWrite(ENA, HIGH);
-  delay(3000);
-
-  // Stop and coast
-  digitalWrite(ENA, LOW);
-  delay(2000);
 }
