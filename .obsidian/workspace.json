@@ -1,0 +1,270 @@
+{
+  "main": {
+    "id": "d1cd0e5373295144",
+    "type": "split",
+    "children": [
+      {
+        "id": "f69041169a1f0b17",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6b3014708a1bf0b8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02 Experiments/2026-11-28 - First motor test.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-11-28 - First motor test"
+            }
+          },
+          {
+            "id": "2457b15c995f192f",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "06 Attachments/IMG_8425.jpg"
+              },
+              "icon": "lucide-image",
+              "title": "IMG_8425"
+            }
+          },
+          {
+            "id": "24014fd9878a219f",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "06 Attachments/IMG_8424.jpg"
+              },
+              "icon": "lucide-image",
+              "title": "IMG_8424"
+            }
+          },
+          {
+            "id": "eb8bba28e409e6cf",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "06 Attachments/IMG_8425.jpg"
+              },
+              "icon": "lucide-image",
+              "title": "IMG_8425"
+            }
+          },
+          {
+            "id": "1acd31c67c87c2e1",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "06 Attachments/DCmotor.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "DCmotor"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3f27ccd4d5753308",
+    "type": "split",
+    "children": [
+      {
+        "id": "3410a32372071d72",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d46282ba00c596df",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "ec4c3d7d39304398",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "780b54708f235143",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "bf3ea110f1ed3828",
+    "type": "split",
+    "children": [
+      {
+        "id": "83f44fab83ac8867",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f5cea615e2295570",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "02 Experiments/2026-11-28 - First motor test.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "8552d5b23de6d326",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "02 Experiments/2026-11-28 - First motor test.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "9902225a4de34ba5",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "888e226e2ec4f9e2",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "c089b16d0c396792",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "02 Experiments/2026-11-28 - First motor test.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "d46282ba00c596df",
+  "lastOpenFiles": [
+    "06 Attachments/IMG_8424.jpg",
+    "06 Attachments/IMG_8425.jpg",
+    "02 Experiments/2026-11-28 - First motor test.md",
+    "06 Attachments/IMG_8426.jpg",
+    "05 Templates/Experiment Template.md",
+    "03 Reference/Equipment Inventory.md",
+    "06 Attachments/DCmotor.pdf",
+    "03 Reference/Formulae.md",
+    "06 Attachments/A000066-datasheet.pdf",
+    "06 Attachments/hc06.pdf",
+    "06 Attachments/PRT-12046_Web.pdf",
+    "06 Attachments/L298N Motor Driver.pdf",
+    "06 Attachments/Pasted image 20261128204637.png",
+    "05 Templates/Wiring Record.md",
+    "07 Code/01_motor_direction_test/commented code.md",
+    "06 Attachments/UT890 Series Flyer.pdf",
+    "04 Troubleshooting/Troubleshooting Log.md",
+    "01 Lab Log/Lab Log.md",
+    "Next Experiments.md",
+    "06 Attachments/IMG_8419.heic",
+    "06 Attachments/IMG_8418.heic",
+    "06 Attachments/um_gie_2wd_L298_LineFollowing_v1a.pdf",
+    "07 Code/01_motor_direction_test/01_motor_direction_test.ino",
+    "06 Attachments/README.md",
+    "Home.md",
+    "07 Code/README.md",
+    "Welcome.md"
+  ]
+}
