@@ -16,7 +16,11 @@ What do I expect to happen, and why?
 
 ## Equipment
 
-Links to equipment and component records.
+| [[DC Power Supply - SPS-C3010]] |
+| :----------------------- |
+| [[Multimeter - UNI-T UT890D+]]        |
+| [[Oscilloscope - FNIRSi DSO510]]        |
+|                          |
 
 ## Setup
 

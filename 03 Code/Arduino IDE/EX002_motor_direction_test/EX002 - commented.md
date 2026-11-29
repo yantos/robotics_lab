@@ -62,6 +62,7 @@ void loop() {
   // delay() pauses program execution.
   // Its argument is in milliseconds.
   // 3000 milliseconds = 3 seconds.
+  // During the final experiment, the motor was run for 7 seconds, and paused for 4 seconds, to allow measurements to be taken between startup spikes and coasting dips.
 
   delay(3000);
 

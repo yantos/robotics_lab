@@ -3,16 +3,18 @@ date: 2026-11-28
 tags:
   - experiment
   - motor
-status: completed
+status: incomplete, awaiting instruments
 ---
 # First motor test
 
 ## Question
 What are the actual characteristics of the DC motors, including back EMF and stall current? 
 ## Equipment
-- Bench DC power supply
-- Multimeter
-- 2x DC motors (labelled L and R)
+| [[DC Power Supply - SPS-C3010]]                  |
+| :---------------------------------------- |
+| [[Multimeter - UNI-T UT890D+]]                         |
+| [[DC Motor - TFK-280SA-22125]] x2, labelled L and R) |
+
 ## Wiring
 - Bench supply provides voltage directly to DC motor
 ## Code
@@ -27,8 +29,8 @@ n/a
 - it was difficult to get clear readings watching the current on the power supply. Reading were much more stable inserting the multimeter into the circuit.
 ## Measurements and observations
 - Motor L winding resistance: 2.4 Ω.
-- Observed starting voltage: approximately 4 V under the initial test conditions.
-- Lowest indicated voltage at which rotation was sustained: approximately 0.3 V.
+- Observed starting voltage: approximately 1.0 V under the initial test conditions.
+- Lowest indicated voltage at which rotation was sustained: approximately 0.7 V.
 
 | Applied Voltage | Measured Current | Calculated Input power | Estimated Back EMF | Estimated stall current |
 | --------------- | ---------------- | ---------------------- | ------------------ | ----------------------- |

@@ -1,0 +1,12 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "Board": "multitext",
+    "Component 1": "multitext",
+    "Components": "multitext",
+    "experiments": "multitext",
+    "equipment": "multitext"
+  }
+}
