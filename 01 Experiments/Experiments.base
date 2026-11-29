@@ -1,0 +1,14 @@
+views:
+  - type: table
+    name: Experiments
+    filters:
+      and:
+        - file.tags.contains("experiment")
+        - '!file.fullname.contains("template")'
+    order:
+      - file.name
+      - date
+      - status
+    sort:
+      - property: Type
+        direction: ASC

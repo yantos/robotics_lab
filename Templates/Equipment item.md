@@ -1,6 +1,0 @@
----
-Type:
-Description:
-Documentation:
----
-## Notes

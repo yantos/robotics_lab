@@ -1,5 +1,6 @@
 ---
-experiments:
+tags:
+  - circuit
 ---
 ## Modules and Components
 

@@ -13,12 +13,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "01 Experiments/Experiment notes/EX001 - Motor test - profiling.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Home"
+              "title": "EX001 - Motor test - profiling"
+            }
+          },
+          {
+            "id": "80a74bb03eda6a86",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01 Experiments/Experiment notes/EX001 - Motor test - profiling.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "EX001 - Motor test - profiling"
             }
           }
         ]
@@ -55,7 +69,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:L298N",
+                "query": "[\"item type\"]",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -170,12 +184,12 @@
               "title": "Outline"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -188,44 +202,44 @@
       "bases:Create new base": false
     }
   },
-  "active": "d46282ba00c596df",
+  "active": "6b3014708a1bf0b8",
   "lastOpenFiles": [
+    "01 Experiments/Experiments.base",
+    "04 Equipment/Equipment inventory.base",
+    "Templates/Experiment (template).md",
     "Home.md",
-    "02 Circuits/Circuits/Untitled.md",
-    "04 Equipment/Items/Bluetooth module - HC-06.md",
-    "Templates",
-    "Untitled.md",
-    "04 Equipment/Equipment inventory.md",
-    "02 Circuits/Circuits and wiring.md",
-    "02 Circuits/Circuits/Arduino + motor driver + single motor.md",
-    "02 Circuits/Circuits",
-    "01 Experiments/Lab Log.md",
-    "01 Experiments/Experiments",
-    "Templates/Circuit.md",
-    "04 Equipment/Items/Arduino - Uno R3 (Edubotics).md",
-    "01 Experiments/Experiments/EX002 - Motor driver test - single motor.md",
-    "Templates/Equipment item.md",
-    "Attachments/2026-11-28 - first motor test - wiring diagram.svg",
-    "04 Equipment/Items/Oscilloscope - FNIRSi DSO510.md",
-    "04 Equipment/Items/Breadboard - PRT-12046.md",
-    "04 Equipment/Items/DC Motor - TFK-280SA-22125.md",
-    "04 Equipment/Items/DC Power Supply - SPS-C3010.md",
-    "01 Experiments/Experiments/EX001 - Motor test - profiling.md",
-    "Templates/Experiment.md",
-    "04 Equipment/Items/Multimeter - UNI-T UT890D+.md",
-    "04 Equipment/Items/Motor driver - L298N.md",
-    "03 Code/Python",
-    "03 Code/Arduino IDE",
-    "Items.md",
     "05 Reference/Formulae.md",
-    "05 Reference/C++ (Arduino) notes.md",
-    "04 Equipment/Items",
+    "01 Experiments/Lab Log.md",
+    "01 Experiments/Experiment notes/EX002 - Motor driver test - single motor.md",
+    "02 Circuits/Circuit notes/Arduino + motor driver + single motor.md",
+    "02 Circuits/Circuits and wiring diagrams.base",
+    "01 Experiments/Experiment notes/EX001 - Motor test - profiling.md",
+    "04 Equipment/Equipment notes/Multimeter - UT890D+.md",
     "Attachments/hc06.pdf",
+    "Attachments/PRT-12046_Web.pdf",
     "Attachments/DCmotor.pdf",
-    "Attachments/L298N Motor Driver.pdf",
-    "Attachments/FNIRSi DSO510 Manual.pdf",
-    "03 Code/Arduino IDE/EX002_motor_direction_test/EX002 - commented.md",
-    "Welcome.md",
+    "Templates/Equipment (template).md",
+    "04 Equipment/Equipment notes/Oscilloscope - FNIRSi DSO510.md",
+    "04 Equipment/Equipment notes/Bluetooth module - HC-06.md",
+    "04 Equipment/Equipment notes/Battery - Li-ion 18650.md",
+    "04 Equipment/Equipment notes/Arduino - Uno R3 (Edubotics).md",
+    "04 Equipment/Equipment notes/Breadboard - PRT-12046.md",
+    "04 Equipment/Equipment notes/DC Motor - TFK-280SA-22125.md",
+    "04 Equipment/Equipment notes/DC Power Supply - SPS-C3010.md",
+    "04 Equipment/Equipment notes/Motor driver - L298N.md",
+    "04 Equipment/Equipment inventory.md",
+    "02 Circuits/Circuits/Untitled.md",
+    "02 Circuits/Circuits and wiring diagrams.md",
+    "Untitled.base",
+    "Templates/Circuit (template).md",
+    "Untitled.md",
+    "01 Experiments/Experiments/Untitled.md",
+    "Untitled 1.base",
+    "Templates",
+    "02 Circuits/Circuit notes",
+    "Attachments/2026-11-28 - first motor test - wiring diagram.svg",
+    "Items.md",
+    "05 Reference/C++ (Arduino) notes.md",
     "Pasted image 20261129004738.png",
     "Attachments/Startup_surges.svg",
     "Pasted image 20261128234245.png",

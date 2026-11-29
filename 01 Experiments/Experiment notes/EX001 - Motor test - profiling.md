@@ -12,7 +12,7 @@ What are the actual characteristics of the DC motors, including back EMF and sta
 ## Equipment
 | [[DC Power Supply - SPS-C3010]]                  |
 | :---------------------------------------- |
-| [[Multimeter - UNI-T UT890D+]]                         |
+| [[Multimeter - UT890D+]]                         |
 | [[DC Motor - TFK-280SA-22125]] x2, labelled L and R) |
 
 ## Wiring

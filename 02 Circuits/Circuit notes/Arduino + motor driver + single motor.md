@@ -1,5 +1,6 @@
 ---
-experiments: "[[EX002 - Motor driver test - single motor]]"
+tags:
+  - circuit
 ---
 Modules and ## Components
 

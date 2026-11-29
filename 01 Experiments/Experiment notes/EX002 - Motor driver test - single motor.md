@@ -14,7 +14,7 @@ Can I control the direction of rotation of a DC motor using an Arduino and L298N
 
 | [[DC Power Supply - SPS-C3010]]  |
 | :------------------------------- |
-| [[Multimeter - UNI-T UT890D+]]   |
+| [[Multimeter - UT890D+]]   |
 | [[Oscilloscope - FNIRSi DSO510]] |
 
 ## Wiring

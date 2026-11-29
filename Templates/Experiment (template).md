@@ -9,31 +9,30 @@ status: planned
 ## Question
 
 What am I trying to establish?
-
+- 
 ## Prediction
 
 What do I expect to happen, and why?
-
+- 
 ## Equipment
-
-| [[DC Power Supply - SPS-C3010]] |
-| :----------------------- |
-| [[Multimeter - UNI-T UT890D+]]        |
-| [[Oscilloscope - FNIRSi DSO510]]        |
-|                          |
-
+- [[DC Power Supply - SPS-C3010]]
+- [[Multimeter - UT890D+]]
+- [[Oscilloscope - FNIRSi DSO510]]
 ## Setup
 
-Wiring, power settings, diagrams and photographs.
+Circuits and wiring diagrams
 
+- 
 ## Procedure
 
 Brief description sufficient to reproduce the experiment.
+- 
 
 ## Code
 
 Link to the exact sketch used.
 
+- 
 ## Measurements and observations
 
 Raw measurements, test conditions and qualitative observations.

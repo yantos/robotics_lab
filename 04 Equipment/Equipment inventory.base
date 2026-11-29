@@ -1,0 +1,18 @@
+views:
+  - type: table
+    name: View
+    filters:
+      and:
+        - file.tags.contains("equipment")
+        - '!file.name.contains("template")'
+    order:
+      - file.name
+      - Description
+      - Type
+      - Documentation
+      - availability
+      - QTY
+      - file.backlinks
+    sort:
+      - property: Description
+        direction: ASC
