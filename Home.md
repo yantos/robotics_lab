@@ -8,15 +8,25 @@ A practical notebook for learning robotics through experiments.
 - [[Formulae]] — study and add theory and equations
 - [[C++ (Arduino) notes]] - study and collect programming tips
 
-## Next steps
+## Line Follower Robot - Project steps
 
-- [ ] add a second motor
-- [ ] servo power 
+- [ ] motor power profiles
+- [ ] power motor driver (single motor)
+- [ ] power whole circuit from 7.4 V supply
+- [ ] power from Li-ion battery pack
+- [ ] add a second motor (differential steering)
+- [ ] servo power & calibration
+- [ ] IR control
 - [ ] Bluetooth control 
+- [ ] Python data processing
+- [ ] Line sensor
+- [ ] sonar obstacle sensor
+- [ ] robot assembly and testing
 
-## Notes
+## Obsidian Notes
 
-- Obsidian supports equations between `$...$` (inline) or `$$...$$` (display). No extra plugins are needed. 
-- Don't paste images into the .md files as it makes them less portable - put photographs in ` Attachments` instead.
+- **To create a new note**: create a new note in the relevant folder (experiment, equipment, circuit) then cmd + P and "Templates: Insert template"
+- **To write a formula:** Obsidian supports equations between `$...$` (inline) or `$$...$$` (display). No extra plugins are needed. 
+- **To add an image to a note**: Don't paste images into the .md files as it makes them less portable - put photographs in ` Attachments` and link to them instead.
 
 
