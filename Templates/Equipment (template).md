@@ -2,8 +2,9 @@
 tags:
   - equipment
 item type:
-documentation:
 description:
+documentation:
+quantity:
 availability:
 ---
 ## Notes

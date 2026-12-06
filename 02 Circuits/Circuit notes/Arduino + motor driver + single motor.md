@@ -2,7 +2,7 @@
 tags:
   - circuit
 ---
-Modules and ## Components
+## Modules and Components
 
 | [[Arduino - Uno R3 (Edubotics)]] |
 | :------------------------------- |

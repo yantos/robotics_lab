@@ -4,35 +4,33 @@
     "type": "split",
     "children": [
       {
-        "id": "f69041169a1f0b17",
+        "id": "3d9b8ef164183601",
         "type": "tabs",
         "children": [
           {
-            "id": "6b3014708a1bf0b8",
+            "id": "403c42b430c66c65",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01 Experiments/Experiment notes/EX001 - Motor test - profiling.md",
+                "file": "02 Circuits/Circuit notes/Arduino + HW-096 motor speed feedback.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "EX001 - Motor test - profiling"
+              "title": "Arduino + HW-096 motor speed feedback"
             }
           },
           {
-            "id": "80a74bb03eda6a86",
+            "id": "2936f8ca3c6466c7",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "01 Experiments/Experiment notes/EX001 - Motor test - profiling.md",
-                "mode": "source",
-                "source": false
+                "file": "Attachments/Datasheets/SG90.pdf"
               },
-              "icon": "lucide-file",
-              "title": "EX001 - Motor test - profiling"
+              "icon": "lucide-file-text",
+              "title": "SG90"
             }
           }
         ]
@@ -97,7 +95,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 443.01171875
   },
   "right": {
     "id": "bf3ea110f1ed3828",
@@ -202,52 +200,53 @@
       "bases:Create new base": false
     }
   },
-  "active": "6b3014708a1bf0b8",
+  "active": "403c42b430c66c65",
   "lastOpenFiles": [
-    "Home.md",
-    "01 Experiments/Experiment notes/EX001 - Motor test - profiling.md",
-    "01 Experiments/Experiments.base",
-    "04 Equipment/Equipment inventory.base",
-    "Templates/Experiment (template).md",
-    "05 Reference/Formulae.md",
-    "01 Experiments/Lab Log.md",
-    "01 Experiments/Experiment notes/EX002 - Motor driver test - single motor.md",
+    "01 Experiments/Experiment notes/EX005 — Dual Encoder Integration and Mechanical Alignment.md",
+    "03 Code/Arduino IDE/TEST_HC89_LnR/TEST_HC89_LnR.ino",
+    "03 Code/Arduino IDE/TEST_HC89_LnR",
     "02 Circuits/Circuit notes/Arduino + motor driver + single motor.md",
-    "02 Circuits/Circuits and wiring diagrams.base",
-    "04 Equipment/Equipment notes/Multimeter - UT890D+.md",
-    "Attachments/hc06.pdf",
-    "Attachments/PRT-12046_Web.pdf",
-    "Attachments/DCmotor.pdf",
-    "Templates/Equipment (template).md",
-    "04 Equipment/Equipment notes/Oscilloscope - FNIRSi DSO510.md",
-    "04 Equipment/Equipment notes/Bluetooth module - HC-06.md",
-    "04 Equipment/Equipment notes/Battery - Li-ion 18650.md",
+    "01 Experiments/Experiment notes/EX004 – Characterisation of Electrical Noise.md",
+    "Attachments/Datasheets/170202-Optical Slot Sensor.pdf",
+    "04 Equipment/Equipment notes/Optical Slot Sensor - HC-89 Interrupt Sensor.md",
+    "01 Experiments/Experiment notes/EX003 - rotary encoder.md",
+    "Attachments/EX003 - motor speed feedback wiring.svg",
+    "Attachments/IMG_8448.JPG",
+    "Attachments/IMG_8447.JPG",
+    "04 Equipment/Equipment notes/Ultrasonic distance sensor - HC-SR04.md",
+    "Attachments/Optical Slot Sensor - product reference.webp",
+    "02 Circuits/Circuit notes/Arduino + HW-096 motor speed feedback.md",
+    "Attachments/IMG_8445.JPG",
+    "Attachments/IMG_8444.JPG",
+    "Attachments/IMG_8443.JPG",
+    "04 Equipment/Equipment notes/IR Line Tracking Sensor - HW-096.md",
+    "Attachments/IMG_8441.jpg",
+    "03 Code/Arduino IDE/EX003_IR_sensor_callibration/EX003_IR_sensor_callibration.ino",
+    "03 Code/Arduino IDE/EX003_IR_sensor_callibration",
+    "Datasets/IR_rotary_encoder_testcsv",
+    "03 Code/Arduino IDE/EX003_rotary_encoder_to_serial/EX003_rotary_encoder_to_serial.ino",
+    "03 Code/Arduino IDE/EX003_rotary_encoder_to_serial",
+    "01 Experiments/Experiment notes/EX002 - Motor driver test - single motor.md",
+    "04 Equipment/Equipment notes/IR Emitter LED - unmarked.md",
+    "Attachments/IMG_8440.JPG",
+    "04 Equipment/Equipment notes/IR Receiver Module - KY-022 style.md",
+    "Attachments/IMG_8439.JPG",
+    "04 Equipment/Equipment notes/Servo - SG90.md",
+    "Attachments/Datasheets/HCSR04.pdf",
+    "Attachments/Datasheets/SG90.pdf",
+    "04 Equipment/Equipment notes/DC-DC Buck Converter - XL4015.md",
     "04 Equipment/Equipment notes/Arduino - Uno R3 (Edubotics).md",
-    "04 Equipment/Equipment notes/Breadboard - PRT-12046.md",
-    "04 Equipment/Equipment notes/DC Motor - TFK-280SA-22125.md",
-    "04 Equipment/Equipment notes/DC Power Supply - SPS-C3010.md",
     "04 Equipment/Equipment notes/Motor driver - L298N.md",
-    "04 Equipment/Equipment inventory.md",
-    "02 Circuits/Circuits/Untitled.md",
-    "02 Circuits/Circuits and wiring diagrams.md",
-    "Untitled.base",
-    "Templates/Circuit (template).md",
-    "Untitled.md",
-    "01 Experiments/Experiments/Untitled.md",
-    "Untitled 1.base",
-    "Templates",
-    "02 Circuits/Circuit notes",
-    "Attachments/2026-11-28 - first motor test - wiring diagram.svg",
-    "Items.md",
-    "05 Reference/C++ (Arduino) notes.md",
-    "Pasted image 20261129004738.png",
-    "Attachments/Startup_surges.svg",
-    "Pasted image 20261128234245.png",
-    "Pasted image 20261128234629.png",
-    "Pasted image 20261128234609.png",
-    "Pasted image 20261128234538.png",
-    "Pasted image 20261128234257.png",
-    "Pasted image 20261128234254.png",
-    "Attachments/L298N_jumper_configuration.svg"
+    "04 Equipment/Equipment notes/Battery - Li-ion 18650.md",
+    "Home.md",
+    "Attachments/README.md",
+    "04 Equipment/Equipment notes/Battery Charger - B0-2.md",
+    "01 Experiments/Experiment notes/EX001 - Motor profiling.md",
+    "04 Equipment/Equipment notes/DC Motor - TFK-280SA-22125.md",
+    "Templates/Experiment (template).md",
+    "04 Equipment/Equipment notes/Multimeter - UT890D+.md",
+    "Templates/Equipment (template).md",
+    "05 Reference/Formulae.md",
+    "01 Experiments/Lab Log.md"
   ]
 }

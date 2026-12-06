@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">EX003 motor speed feedback wiring</title>
+  <desc id="desc">Arduino Uno reads a reflective HW-096 sensor on digital pin 2 and controls an L298N motor driver. A bench supply powers the motor driver. Grounds are common.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #17212b; }
+      .title { font-size: 28px; font-weight: 700; }
+      .sub { font-size: 15px; fill: #52616b; }
+      .head { font-size: 18px; font-weight: 700; }
+      .label { font-size: 14px; }
+      .small { font-size: 12px; fill: #52616b; }
+      .box { fill: #f7fafc; stroke: #293b4a; stroke-width: 2; rx: 12; }
+      .wire { fill: none; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+      .logic { stroke: #2878c8; }
+      .sensorp { stroke: #16a085; }
+      .signal { stroke: #8b4bb7; }
+      .motorp { stroke: #d94b3d; }
+      .gnd { stroke: #37434b; }
+      .supply { stroke: #e58a20; }
+      .pin { font-size: 13px; font-weight: 600; }
+    </style>
+  </defs>
+  <rect width="1200" height="820" fill="#ffffff"/>
+  <text x="40" y="48" class="title">EX003 · Motor speed feedback</text>
+  <text x="40" y="76" class="sub">Logical wiring based on the working setup and project pin assignments. Follow the labels on your boards.</text>
+
+  <!-- Arduino -->
+  <rect x="55" y="150" width="285" height="360" class="box"/>
+  <text x="82" y="185" class="head">Arduino Uno R3</text>
+  <text x="82" y="232" class="pin">D2  ← HW-096 selected OUT</text>
+  <text x="82" y="274" class="pin">D9  → L298N ENA (PWM)</text>
+  <text x="82" y="316" class="pin">D7  → L298N IN1</text>
+  <text x="82" y="358" class="pin">D8  → L298N IN2</text>
+  <text x="82" y="385" class="pin">3.3V → HW-096 supply rail</text>
+  <text x="82" y="414" class="pin">5V  → L298N logic rail</text>
+  <text x="82" y="456" class="pin">GND → common ground rail</text>
+  <text x="82" y="485" class="small">USB powers the Arduino.</text>
+
+  <!-- Breadboard rails -->
+  <rect x="420" y="145" width="250" height="250" class="box"/>
+  <text x="445" y="180" class="head">Breadboard rails</text>
+  <line x1="455" y1="222" x2="635" y2="222" stroke="#16a085" stroke-width="8"/>
+  <text x="455" y="250" class="label">+3.3V · HW-096</text>
+  <line x1="455" y1="277" x2="635" y2="277" stroke="#d94b3d" stroke-width="8"/>
+  <text x="455" y="305" class="label">+5V · L298N logic</text>
+  <line x1="455" y1="332" x2="635" y2="332" stroke="#37434b" stroke-width="8"/>
+  <text x="455" y="360" class="label">Common GND</text>
+
+  <!-- HW-096 -->
+  <rect x="790" y="135" width="340" height="230" class="box"/>
+  <text x="820" y="174" class="head">HW-096 controller</text>
+  <text x="820" y="215" class="label">VCC  ← +3.3V rail</text>
+  <text x="820" y="252" class="label">GND  ← common GND</text>
+  <text x="820" y="289" class="label">Selected OUT → Arduino D2</text>
+  <text x="820" y="333" class="small">One sensor head faces the rotating target.</text>
+
+  <!-- L298N -->
+  <rect x="790" y="465" width="340" height="315" class="box"/>
+  <text x="820" y="505" class="head">L298N · channel A</text>
+  <text x="820" y="535" class="label">Motor supply ← bench +6V</text>
+  <text x="820" y="570" class="label">5V logic ← Arduino 5V</text>
+  <text x="820" y="605" class="label">GND ← common GND</text>
+  <text x="820" y="640" class="label">ENA ← D9 (PWM)</text>
+  <text x="820" y="675" class="label">IN1 ← D7</text>
+  <text x="820" y="710" class="label">IN2 ← D8</text>
+  <text x="820" y="745" class="label">OUT1 / OUT2 → motor</text>
+  <text x="820" y="768" class="small">ENA and 5V-EN jumpers removed.</text>
+
+  <!-- PSU -->
+  <rect x="420" y="485" width="250" height="185" class="box"/>
+  <text x="445" y="520" class="head">Bench supply</text>
+  <text x="445" y="562" class="label">+6.0V → L298N motor supply</text>
+  <text x="445" y="600" class="label">− → common GND</text>
+  <text x="445" y="642" class="small">Photo: 6.01V, 0.301A limit set.</text>
+
+  <!-- Motor and target -->
+  <rect x="55" y="590" width="285" height="130" class="box"/>
+  <text x="82" y="628" class="head">DC motor + flywheel</text>
+  <text x="82" y="664" class="label">Driven from L298N OUT1/OUT2</text>
+  <text x="82" y="695" class="small">Reflective sensor aimed at target.</text>
+
+  <!-- wires: Arduino to breadboard -->
+  <path d="M340 385 H380 V222 H420" class="wire sensorp"/>
+  <path d="M340 414 H390 V277 H420" class="wire logic"/>
+  <path d="M340 456 H400 V332 H420" class="wire gnd"/>
+  <!-- breadboard to sensor -->
+  <path d="M670 222 H725 V215 H790" class="wire sensorp"/>
+  <path d="M670 332 H740 V252 H790" class="wire gnd"/>
+  <!-- sensor out to D2 -->
+  <path d="M790 289 H740 V105 H375 V232 H340" class="wire signal"/>
+  <!-- Arduino control to L298N -->
+  <path d="M340 274 H375 V385 H745 V640 H790" class="wire signal"/>
+  <path d="M340 316 H390 V405 H760 V675 H790" class="wire signal"/>
+  <path d="M340 358 H405 V425 H775 V710 H790" class="wire signal"/>
+  <!-- 5V logic rail to L298N -->
+  <path d="M635 277 H705 V570 H790" class="wire logic"/>
+  <!-- common ground rail to sensor, driver, and supply -->
+  <path d="M635 332 H690 V605 H790" class="wire gnd"/>
+  <path d="M635 332 H395 V600 H420" class="wire gnd"/>
+  <!-- bench supply positive to motor supply input -->
+  <path d="M670 562 H745 V535 H790" class="wire supply"/>
+  <!-- motor outputs -->
+  <path d="M790 745 H720 V760 H375 V665 H340" class="wire motorp"/>
+  <path d="M790 760 H700 V780 H355 V685 H340" class="wire gnd"/>
+
+  <text x="40" y="785" class="small">Signal pin labels and connection layout are schematic; verify each connection against the board silkscreen before powering.</text>
+</svg>
