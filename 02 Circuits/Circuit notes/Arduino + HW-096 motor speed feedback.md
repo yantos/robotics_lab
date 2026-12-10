@@ -2,7 +2,7 @@
 tags:
   - circuit
 ---
-## Modules and Components
+L298N## Modules and Components
 
 | Component |
 | --- |

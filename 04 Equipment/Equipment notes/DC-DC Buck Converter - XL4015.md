@@ -5,6 +5,7 @@ item type: Module
 description: Adjustable XL4015-based DC–DC step-down converter module
 documentation:
   - "[[XL4015-EN.pdf]]"
+  - "[[XL4015-EN.pdf]]"
 quantity: "1"
 availability: Available, untested
 ---

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02 Circuits/Circuit notes/Arduino + HW-096 motor speed feedback.md",
+                "file": "04 Equipment/Equipment notes/Voltage Regulator - MC7905CT.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Arduino + HW-096 motor speed feedback"
+              "title": "Voltage Regulator - MC7905CT"
             }
           },
           {
@@ -200,9 +200,27 @@
       "bases:Create new base": false
     }
   },
-  "active": "403c42b430c66c65",
+  "active": "d46282ba00c596df",
   "lastOpenFiles": [
+    "Attachments/Datasheets/XL4015-EN.pdf",
+    "04 Equipment/Equipment notes/Voltage Regulator - MC7905CT.md",
+    "04 Equipment/Equipment notes/Voltage Regulator - L7812CV.md",
+    "Attachments/IMG_8488.JPG",
+    "04 Equipment/Equipment notes/DC-DC Buck Converter - XL4015.md",
+    "Attachments/Datasheets/H7808.pdf",
+    "04 Equipment/Equipment notes/Voltage Regulator - H7808A.md",
+    "04 Equipment/Equipment notes/Voltage regulator - H7808A 8 V.md",
+    "Attachments/IMG_8486.JPG",
+    "Attachments/Datasheets/H7808A - 8 V linear regulator.pdf",
+    "Attachments/H7808A voltage regulator - photo.jpg",
+    "01 Experiments/Experiment notes/EX006 — Motor interference and Arduino power integrity.md",
+    "Datasets/serial.csv",
+    "Attachments/Datasheets/A000066-datasheet.pdf",
+    "04 Equipment/Equipment notes/Arduino - Uno R3 (Edubotics).md",
     "01 Experiments/Experiment notes/EX005 — Dual Encoder Integration and Mechanical Alignment.md",
+    "02 Circuits/Circuit notes/Arduino + HW-096 motor speed feedback.md",
+    "03 Code/Arduino IDE/EX006_2_motors_two_rotary_encoder_to_serial/EX006_2_motors_two_rotary_encoder_to_serial.ino",
+    "03 Code/Arduino IDE/EX006_2_motors_two_rotary_encoder_to_serial",
     "03 Code/Arduino IDE/TEST_HC89_LnR/TEST_HC89_LnR.ino",
     "03 Code/Arduino IDE/TEST_HC89_LnR",
     "02 Circuits/Circuit notes/Arduino + motor driver + single motor.md",
@@ -215,38 +233,20 @@
     "Attachments/IMG_8447.JPG",
     "04 Equipment/Equipment notes/Ultrasonic distance sensor - HC-SR04.md",
     "Attachments/Optical Slot Sensor - product reference.webp",
-    "02 Circuits/Circuit notes/Arduino + HW-096 motor speed feedback.md",
     "Attachments/IMG_8445.JPG",
     "Attachments/IMG_8444.JPG",
     "Attachments/IMG_8443.JPG",
     "04 Equipment/Equipment notes/IR Line Tracking Sensor - HW-096.md",
-    "Attachments/IMG_8441.jpg",
     "03 Code/Arduino IDE/EX003_IR_sensor_callibration/EX003_IR_sensor_callibration.ino",
-    "03 Code/Arduino IDE/EX003_IR_sensor_callibration",
-    "Datasets/IR_rotary_encoder_testcsv",
-    "03 Code/Arduino IDE/EX003_rotary_encoder_to_serial/EX003_rotary_encoder_to_serial.ino",
-    "03 Code/Arduino IDE/EX003_rotary_encoder_to_serial",
     "01 Experiments/Experiment notes/EX002 - Motor driver test - single motor.md",
     "04 Equipment/Equipment notes/IR Emitter LED - unmarked.md",
-    "Attachments/IMG_8440.JPG",
     "04 Equipment/Equipment notes/IR Receiver Module - KY-022 style.md",
-    "Attachments/IMG_8439.JPG",
     "04 Equipment/Equipment notes/Servo - SG90.md",
-    "Attachments/Datasheets/HCSR04.pdf",
-    "Attachments/Datasheets/SG90.pdf",
-    "04 Equipment/Equipment notes/DC-DC Buck Converter - XL4015.md",
-    "04 Equipment/Equipment notes/Arduino - Uno R3 (Edubotics).md",
     "04 Equipment/Equipment notes/Motor driver - L298N.md",
     "04 Equipment/Equipment notes/Battery - Li-ion 18650.md",
     "Home.md",
     "Attachments/README.md",
     "04 Equipment/Equipment notes/Battery Charger - B0-2.md",
-    "01 Experiments/Experiment notes/EX001 - Motor profiling.md",
-    "04 Equipment/Equipment notes/DC Motor - TFK-280SA-22125.md",
-    "Templates/Experiment (template).md",
-    "04 Equipment/Equipment notes/Multimeter - UT890D+.md",
-    "Templates/Equipment (template).md",
-    "05 Reference/Formulae.md",
-    "01 Experiments/Lab Log.md"
+    "01 Experiments/Experiment notes/EX001 - Motor profiling.md"
   ]
 }
