@@ -41,6 +41,16 @@ Measurements during operation were difficult because the motors ran for only one
 ### 2. Attempt to capture the reset event
 Returned to DC coupling and used a falling-edge single-event trigger at approximately 4 V on the Uno 5V rail. With L motor running alone, the scope did not trigger despite resets. No change was observed on the RESET pin during resets. Neither observation rules out short disturbances that the instrument or acquisition settings failed to capture.
 
+Method,Supply_V,PWM,Vpp_mV,Current_mA,Time_to_reset_s,Serial
+Enable PWM,6.0,150,160mV,395mA,n/a,Corrupted
+Enable PWM,6.0,255,393.33mV,460mA,n/a,Corrupted
+Enable PWM,6.7,150,248mV,435mA,n/a,Corrupted
+Enable PWM,6.7,255,432mV,525mA,n/a,Corrupted
+Input PWM,6.0,150,,,,
+Input PWM,6.0,255,,,,
+Input PWM,6.7,150,,,,
+Input PWM,6.7,255,,,,
+
 ### 3. Separate the driver logic supply
 
 | L298N logic supply | Voltage | Observation |

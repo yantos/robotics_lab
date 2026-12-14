@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "04 Equipment/Equipment notes/Voltage Regulator - MC7905CT.md",
+                "file": "05 Reference/Resistor Color Code.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Voltage Regulator - MC7905CT"
+              "title": "Resistor Color Code"
             }
           },
           {
@@ -202,8 +202,23 @@
   },
   "active": "d46282ba00c596df",
   "lastOpenFiles": [
-    "Attachments/Datasheets/XL4015-EN.pdf",
+    "03 Code/Arduino IDE/TEST_drive_functions/TEST_drive_functions.ino",
+    "03 Code/Arduino IDE/TEST_drive_functions",
+    "03 Code/Arduino IDE/TEST_drive_fucntions/TEST_drive_fucntions.ino",
+    "03 Code/Arduino IDE/TEST_drive_fucntions",
+    "04 Equipment/Equipment notes/Bluetooth module - HC-06.md",
+    "05 Reference/Resistor Color Code.md",
+    "Attachments/Chart-of-Resistor-Color-Code-1536x1224-4016652929.png",
+    "04 Equipment/Equipment notes/Voltage Regulator - L7805CV.md",
+    "04 Equipment/Equipment notes/Voltage regulator board - AMS1117-5.0.md",
+    "Attachments/IMG_8505.JPG",
+    "04 Equipment/Equipment notes/Switch - Arduino starter kit.md",
+    "Attachments/IMG_8506.JPG",
+    "Attachments/Datasheets/A28_Public_Datasheet_.pdf",
+    "04 Equipment/Equipment notes/Battery - Li-ion 18650.md",
+    "01 Experiments/Experiment notes/EX006 — Motor interference and Arduino power integrity.md",
     "04 Equipment/Equipment notes/Voltage Regulator - MC7905CT.md",
+    "Attachments/Datasheets/XL4015-EN.pdf",
     "04 Equipment/Equipment notes/Voltage Regulator - L7812CV.md",
     "Attachments/IMG_8488.JPG",
     "04 Equipment/Equipment notes/DC-DC Buck Converter - XL4015.md",
@@ -213,19 +228,14 @@
     "Attachments/IMG_8486.JPG",
     "Attachments/Datasheets/H7808A - 8 V linear regulator.pdf",
     "Attachments/H7808A voltage regulator - photo.jpg",
-    "01 Experiments/Experiment notes/EX006 — Motor interference and Arduino power integrity.md",
     "Datasets/serial.csv",
     "Attachments/Datasheets/A000066-datasheet.pdf",
     "04 Equipment/Equipment notes/Arduino - Uno R3 (Edubotics).md",
     "01 Experiments/Experiment notes/EX005 — Dual Encoder Integration and Mechanical Alignment.md",
     "02 Circuits/Circuit notes/Arduino + HW-096 motor speed feedback.md",
     "03 Code/Arduino IDE/EX006_2_motors_two_rotary_encoder_to_serial/EX006_2_motors_two_rotary_encoder_to_serial.ino",
-    "03 Code/Arduino IDE/EX006_2_motors_two_rotary_encoder_to_serial",
-    "03 Code/Arduino IDE/TEST_HC89_LnR/TEST_HC89_LnR.ino",
-    "03 Code/Arduino IDE/TEST_HC89_LnR",
     "02 Circuits/Circuit notes/Arduino + motor driver + single motor.md",
     "01 Experiments/Experiment notes/EX004 – Characterisation of Electrical Noise.md",
-    "Attachments/Datasheets/170202-Optical Slot Sensor.pdf",
     "04 Equipment/Equipment notes/Optical Slot Sensor - HC-89 Interrupt Sensor.md",
     "01 Experiments/Experiment notes/EX003 - rotary encoder.md",
     "Attachments/EX003 - motor speed feedback wiring.svg",
@@ -233,20 +243,10 @@
     "Attachments/IMG_8447.JPG",
     "04 Equipment/Equipment notes/Ultrasonic distance sensor - HC-SR04.md",
     "Attachments/Optical Slot Sensor - product reference.webp",
-    "Attachments/IMG_8445.JPG",
-    "Attachments/IMG_8444.JPG",
-    "Attachments/IMG_8443.JPG",
     "04 Equipment/Equipment notes/IR Line Tracking Sensor - HW-096.md",
-    "03 Code/Arduino IDE/EX003_IR_sensor_callibration/EX003_IR_sensor_callibration.ino",
     "01 Experiments/Experiment notes/EX002 - Motor driver test - single motor.md",
     "04 Equipment/Equipment notes/IR Emitter LED - unmarked.md",
     "04 Equipment/Equipment notes/IR Receiver Module - KY-022 style.md",
-    "04 Equipment/Equipment notes/Servo - SG90.md",
-    "04 Equipment/Equipment notes/Motor driver - L298N.md",
-    "04 Equipment/Equipment notes/Battery - Li-ion 18650.md",
-    "Home.md",
-    "Attachments/README.md",
-    "04 Equipment/Equipment notes/Battery Charger - B0-2.md",
-    "01 Experiments/Experiment notes/EX001 - Motor profiling.md"
+    "04 Equipment/Equipment notes/Servo - SG90.md"
   ]
 }

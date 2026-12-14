@@ -57,7 +57,7 @@ void setup() {
 
   attachInterrupt(digitalPinToInterrupt(SENSOR_PIN_R),countPulseR,FALLING);
 
-  Serial.println("Starting both motors in 2 seconds...");
+  Serial.println("Starting both motor L in 2 seconds and motor R in 3 seconds...");
   delay(2000);
 
   // Both motors forward (electrically)
@@ -69,6 +69,7 @@ void setup() {
 
   // Full speed
   analogWrite(ENA, 150); // L motor
+  //delay(1000);
   analogWrite(ENB, 150); // R motor
 
   lastReport = millis();
